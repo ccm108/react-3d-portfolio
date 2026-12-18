@@ -17,7 +17,7 @@ const ParallaxBackground = () => {
             <div 
             className="absolute inset-0 w-full h-screen -z-50"
             style={{
-                backgroundImage: "url(/images/sky2.jpg)",
+                backgroundImage: "url(/images/sky.jpg)",
                 backgroundPosition: "bottom",
                 backgroundSize: "cover"
 
